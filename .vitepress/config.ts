@@ -205,7 +205,7 @@ export default defineConfig({
         items: [
           { text: '錯題整理', link: '/mistakes/my-pitfalls' },
           { text: 'N2 模擬・文法卷 01', link: '/mistakes/n2-mock-grammar-01' },
-          { text: '測驗詳解', items: [{ text: '2026-11-24', link: '/mistakes/quiz/2026-11-24' }, { text: '2026-11-15', link: '/mistakes/quiz/2026-11-15' }] }
+          { text: '測驗詳解', items: [{ text: '2026-11-26', link: '/mistakes/quiz/2026-11-26' }, { text: '2026-11-24', link: '/mistakes/quiz/2026-11-24' }, { text: '2026-11-15', link: '/mistakes/quiz/2026-11-15' }] }
         ]
       },
       { text: '學習方法', link: '/study-method' }
@@ -309,7 +309,7 @@ export default defineConfig({
         items: [
           { text: '錯題整理', link: '/mistakes/my-pitfalls' },
           { text: 'N2 模擬・文法卷 01', link: '/mistakes/n2-mock-grammar-01' },
-          { text: '測驗詳解', items: [{ text: '2026-11-24', link: '/mistakes/quiz/2026-11-24' }, { text: '2026-11-15', link: '/mistakes/quiz/2026-11-15' }] }
+          { text: '測驗詳解', items: [{ text: '2026-11-26', link: '/mistakes/quiz/2026-11-26' }, { text: '2026-11-24', link: '/mistakes/quiz/2026-11-24' }, { text: '2026-11-15', link: '/mistakes/quiz/2026-11-15' }] }
         ]
       },
       {
