@@ -47,6 +47,7 @@ const sections = [
       { icon: '壱', title: 'pack-01', sub: '口語縮約・敬語・數字時間', link: '/listening/pack-01' },
       { icon: '弐', title: 'pack-02', sub: '授受・條件・わけがない', link: '/listening/pack-02' },
       { icon: '参', title: 'pack-03', sub: 'じゃん・おかげで・金額日期', link: '/listening/pack-03' },
+      { icon: '肆', title: 'pack-04', sub: '考前陷阱・先說後改・縮約連發', link: '/listening/pack-04' },
     ],
   },
   {

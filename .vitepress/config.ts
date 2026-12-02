@@ -186,7 +186,8 @@ export default defineConfig({
           { text: '總覽・用法', link: '/listening/' },
           { text: 'pack-01', link: '/listening/pack-01' },
           { text: 'pack-02', link: '/listening/pack-02' },
-          { text: 'pack-03', link: '/listening/pack-03' }
+          { text: 'pack-03', link: '/listening/pack-03' },
+          { text: 'pack-04', link: '/listening/pack-04' }
         ]
       },
       {
@@ -290,7 +291,8 @@ export default defineConfig({
           { text: '總覽・用法', link: '/listening/' },
           { text: 'pack-01', link: '/listening/pack-01' },
           { text: 'pack-02', link: '/listening/pack-02' },
-          { text: 'pack-03', link: '/listening/pack-03' }
+          { text: 'pack-03', link: '/listening/pack-03' },
+          { text: 'pack-04', link: '/listening/pack-04' }
         ]
       },
       {
